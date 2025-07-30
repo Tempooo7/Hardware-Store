@@ -1,0 +1,14 @@
+ID: 
+Item: 
+Category: 
+Price: 
+Stock: 
+Manufacturer: 
+----------------------------
+ID: 12
+Item: hhh
+Category: Laptop
+Price: 2000
+Stock: 5
+Manufacturer: hp
+----------------------------

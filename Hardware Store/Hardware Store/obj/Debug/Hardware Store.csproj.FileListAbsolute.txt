@@ -1,0 +1,15 @@
+C:\Users\Administrator\source\repos\Hardware Store\Hardware Store\bin\Debug\Hardware Store.exe.config
+C:\Users\Administrator\source\repos\Hardware Store\Hardware Store\bin\Debug\Hardware Store.exe
+C:\Users\Administrator\source\repos\Hardware Store\Hardware Store\bin\Debug\Hardware Store.pdb
+C:\Users\Administrator\source\repos\Hardware Store\Hardware Store\obj\Debug\Hardware Store.csproj.AssemblyReference.cache
+C:\Users\Administrator\source\repos\Hardware Store\Hardware Store\obj\Debug\Hardware_Store.Form1.resources
+C:\Users\Administrator\source\repos\Hardware Store\Hardware Store\obj\Debug\Hardware_Store.Properties.Resources.resources
+C:\Users\Administrator\source\repos\Hardware Store\Hardware Store\obj\Debug\Hardware Store.csproj.GenerateResource.cache
+C:\Users\Administrator\source\repos\Hardware Store\Hardware Store\obj\Debug\Hardware Store.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\source\repos\Hardware Store\Hardware Store\obj\Debug\Hardware Store.exe
+C:\Users\Administrator\source\repos\Hardware Store\Hardware Store\obj\Debug\Hardware Store.pdb
+C:\Users\Administrator\source\repos\Hardware Store\Hardware Store\obj\Debug\Hardware_Store.Form2.resources
+C:\Users\Administrator\source\repos\Hardware Store\Hardware Store\obj\Debug\Hardware_Store.Billing.resources
+C:\Users\Administrator\source\repos\Hardware Store\Hardware Store\obj\Debug\Hardware_Store.Categories.resources
+C:\Users\Administrator\source\repos\Hardware Store\Hardware Store\obj\Debug\Hardware_Store.Customers.resources
+C:\Users\Administrator\source\repos\Hardware Store\Hardware Store\obj\Debug\Hardware_Store.Dashboard.resources

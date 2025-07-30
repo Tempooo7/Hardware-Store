@@ -1,0 +1,7 @@
+ID: 68
+Item: victos
+Category: Laptop
+Price: 1314
+Stock: 6
+Manufacturer: hp
+----------------------------
